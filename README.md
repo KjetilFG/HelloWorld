@@ -13,3 +13,4 @@ This repository was created to test Git setup and basic operations.
 - `git add` - Stage files for commit
 - `git commit` - Commit staged changes
 - `git log` - View commit history
+
